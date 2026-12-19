@@ -1,0 +1,124 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FOODIE 🍔"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#E94B32"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delicious food is waiting for you!"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What would you like to eat?"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/searchFood"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Search your favourite food..."
+            android:padding="12dp"
+            android:backgroundTint="#E94B32"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Popular Food"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍔  Burger       Rs. 450"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:padding="15dp"/>
+
+        <Button
+            android:id="@+id/addBurger"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ADD BURGER TO CART"
+            android:backgroundTint="#E94B32"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍕  Pizza          Rs. 900"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:padding="15dp"/>
+
+        <Button
+            android:id="@+id/addPizza"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ADD PIZZA TO CART"
+            android:backgroundTint="#E94B32"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍟  French Fries  Rs. 250"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:padding="15dp"/>
+
+        <Button
+            android:id="@+id/addFries"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ADD FRIES TO CART"
+            android:backgroundTint="#E94B32"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🥪  Sandwich     Rs. 350"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:padding="15dp"/>
+
+        <Button
+            android:id="@+id/addSandwich"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ADD SANDWICH TO CART"
+            android:backgroundTint="#E94B32"/>
+
+        <Button
+            android:id="@+id/cartButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🛒 VIEW MY CART"
+            android:textSize="18sp"
+            android:backgroundTint="#E94B32"
+            android:layout_marginTop="25dp"/>
+
+    </LinearLayout>
+</ScrollView>
